@@ -1,2 +1,16 @@
-*
-!.gitignore
+# Laravel / Lumen
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+.env
+.phpunit.result.cache
+Homestead.yaml
+Homestead.json
+.env.backup
+.php_cs.cache
+.idea/
+.vscode/
+*.log
+*.sqlite
+*.sqlite3
